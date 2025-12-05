@@ -6,14 +6,15 @@ class Task {
 }
 
 let tasks = [
-    new Task('pack spikes for track meet', 'todo'), 
-    new Task('make my bed', 'todo'), 
+    new Task('pack spikes for track meet', 'todo'),
+    new Task('make my bed', 'todo'),
     new Task('walk the dog', 'todo'),
     new Task('write draft english paper', 'doing'),
     new Task('sanding art project', 'doing'),
     new Task('wash the dishes', 'done'),
     new Task('finish math homework', 'done'),
-    new Task('practice my trumpet', 'done')];
+    new Task('practice my trumpet', 'done')
+];
             
 function drawCard(index, task){
     return `<div id="task-${index}" class="card">
